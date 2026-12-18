@@ -1,4 +1,4 @@
-"""Pool each city's cheap-tier validation + test
+"""Risk-control curve. Pool each city's cheap-tier validation + test
 predictions, redraw calibration/test splits of the original sizes R times, and for
 each target alpha record realized test selective risk, the violation frequency
 Pr[risk > alpha] (LTT promises <= delta = 0.1), and coverage.

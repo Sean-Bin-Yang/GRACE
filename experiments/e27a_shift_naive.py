@@ -1,4 +1,4 @@
-"""E27a: does calibrated acceptance keep a reliability
+"""Does calibrated acceptance keep a reliability
 advantage over simple confidence rules under realistic shift? Same pooled valid+test pairs and
 the SAME 200 random / entity-disjoint / spatial-block re-splits as E12/E14 (rng seed 7, unit
 draws consumed in the same order). Acceptance rules fitted on the calibration half:

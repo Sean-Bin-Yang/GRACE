@@ -1,4 +1,4 @@
-""" Pool the target city's
+"""Robustness of LTT risk control to the split protocol. Pool the target city's
 validation and test pairs (cheap-tier predictions of the same trained model) and re-split
 them 200 times into calibration / evaluation halves by
   random        : pairs assigned independently (exchangeable baseline),

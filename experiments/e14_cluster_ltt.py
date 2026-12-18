@@ -1,4 +1,4 @@
-"""E14: cluster-robust LTT. Errors of nearby pairs are correlated, so the binomial bound of
+"""Cluster-robust LTT. Errors of nearby pairs are correlated, so the binomial bound of
 LTT is anti-conservative when calibration and deployment come from different spatial blocks
 (E12). We deflate the sample by the design effect DEFF = 1 + (m_bar - 1) * rho, where rho is
 the intra-cell correlation of the error indicator among accepted calibration pairs (one-way
