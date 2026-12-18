@@ -19,7 +19,7 @@ TRAIN_CITIES[tor]="sin sea mel"
 TRAIN_CITIES[sea]="sin tor mel"
 TRAIN_CITIES[mel]="sin tor sea"
 
-conda activate gtminer_agent
+conda activate grace_agent
 export HF_HOME=${HF_HOME:-$HOME/.cache/huggingface}
 
 for job in "${JOBS[@]}"; do

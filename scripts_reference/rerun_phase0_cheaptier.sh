@@ -1,7 +1,7 @@
 #!/bin/bash
 # Phase 0 of the GRACE experiment re-run: train the cheap-tier BERT classifier
-# for each of the 4 cities using the original, unmodified GTMiner training
-# code (train_GTMiner.py). train.py always writes to config.save_path_kgc
+# for each of the 4 cities using the original, unmodified cheap-tier training
+# code (train_GRACE.py). train.py always writes to config.save_path_kgc
 # ("saved_models/kgc_model.pkl", a single fixed path with no per-city name),
 # so this wrapper renames the checkpoint after each run instead of editing
 # config.py.
@@ -10,11 +10,11 @@
 # (an exact string match, not a startswith check) to decide whether to call
 # .cpu() before .numpy() -- passing --device cuda:0 / cuda:1 silently takes
 # the CPU branch on a GPU tensor and crashes. Do NOT pass a cuda:N device
-# string to train_GTMiner.py. Instead pin each parallel job to one physical
+# string to train_GRACE.py. Instead pin each parallel job to one physical
 # GPU via CUDA_VISIBLE_DEVICES and always pass plain --device cuda.
 cd "$(dirname "$0")/.."   # repository root
 source "$(conda info --base)/etc/profile.d/conda.sh"
-conda activate gtminer38
+conda activate grace38
 
 LOGDIR=logs_rerun
 mkdir -p "$LOGDIR"
@@ -23,7 +23,7 @@ train_one() {
   city=$1
   gpu=$2
   echo "[$(date)] START cheap-tier training: city=$city gpu=$gpu"
-  CUDA_VISIBLE_DEVICES=$gpu python train_GTMiner.py \
+  CUDA_VISIBLE_DEVICES=$gpu python train_GRACE.py \
     --city "$city" \
     --lm bert \
     --lr 3e-5 \
