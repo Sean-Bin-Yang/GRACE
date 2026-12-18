@@ -1,0 +1,10 @@
+# LLM tier + GRACE pipeline (env "grace_agent", Python 3.10)
+torch>=2.7
+transformers>=5.0
+peft>=0.20
+accelerate>=1.0
+numpy>=2.2
+scipy>=1.15
+pandas
+networkx>=3.4
+scikit-learn
